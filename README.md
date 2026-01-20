@@ -23,26 +23,22 @@ You can generate it locally using the provided importer script.
 python -m venv venv
 .\venv\Scripts\activate
 
-markdown
-Copy code
+
 
 3. Install dependencies:
 pip install -r requirements.txt
 
-kotlin
-Copy code
+
 
 4. Create database by importing data:
 python importer.py
 
-markdown
-Copy code
+
 
 5. Run the server:
 python manage.py runserver
 
-yaml
-Copy code
+
 
 ---
 
@@ -53,32 +49,27 @@ Once the server is running, you can access:
 - Busiest hours  
 /busiest-hours
 
-diff
-Copy code
+
 
 - Revenue analysis  
 /revenue-analysis
 
-diff
-Copy code
+
 
 - Long distance trips  
 /long-distance-trips
 
-diff
-Copy code
+
 
 - Location hotspots  
 /location-hotspots
 
-makefile
-Copy code
+
 
 Example:
 http://127.0.0.1:8000/busiest-hours
 
-yaml
-Copy code
+
 
 ---
 
